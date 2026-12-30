@@ -1,0 +1,4 @@
+GET /
+GET /assets/app.js
+GET /api/csrf-token
+GET /api/files?path=

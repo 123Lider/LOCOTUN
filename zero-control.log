@@ -1,0 +1,7 @@
+INFO:     Started server process [9384]
+INFO:     Waiting for application startup.
+2026-12-11 00:46:01,052 INFO locotun control server started base_url=http://127.0.0.1:8000
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59909 - "WebSocket /tunnel/connect?token=lct_UttYPnZDHG-B1YUsWKAtShQruRievnOCbXqHauJeFUE0U1az" [accepted]
+INFO:     connection open
